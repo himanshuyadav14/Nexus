@@ -1,0 +1,36 @@
+export const ACTIVITY_TYPE = {
+  // Task events
+  TASK_CREATED: "TASK_CREATED",
+  TASK_UPDATED: "TASK_UPDATED",
+  TASK_STATUS_CHANGED: "TASK_STATUS_CHANGED",
+  TASK_ASSIGNED: "TASK_ASSIGNED",
+  TASK_DELETED: "TASK_DELETED",
+  // Document events
+  DOC_CREATED: "DOC_CREATED",
+  DOC_UPDATED: "DOC_UPDATED",
+  DOC_DELETED: "DOC_DELETED",
+  // File events
+  FILE_UPLOADED: "FILE_UPLOADED",
+  FILE_DELETED: "FILE_DELETED",
+  // Member events
+  MEMBER_JOINED: "MEMBER_JOINED",
+  MEMBER_REMOVED: "MEMBER_REMOVED",
+  MEMBER_ROLE_CHANGED: "MEMBER_ROLE_CHANGED",
+  // Project events
+  PROJECT_CREATED: "PROJECT_CREATED",
+  PROJECT_UPDATED: "PROJECT_UPDATED",
+  PROJECT_ARCHIVED: "PROJECT_ARCHIVED",
+} as const;
+
+export type ActivityType =
+  (typeof ACTIVITY_TYPE)[keyof typeof ACTIVITY_TYPE];
+
+export const ENTITY_TYPE = {
+  TASK: "Task",
+  DOCUMENT: "Document",
+  FILE: "File",
+  MEMBER: "Member",
+  PROJECT: "Project",
+} as const;
+
+export type EntityType = (typeof ENTITY_TYPE)[keyof typeof ENTITY_TYPE];
